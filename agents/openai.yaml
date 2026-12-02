@@ -1,0 +1,4 @@
+interface:
+  display_name: "磁盘清理"
+  short_description: "只读扫描 macOS 磁盘空间，并在逐项确认后清理明确路径。"
+  default_prompt: "检查我的磁盘空间使用情况，先列出可清理项和影响，不要直接删除"
